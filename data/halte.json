@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "nama": "Terminal Mangkang",
+    "lat": -6.971807,
+    "lng": 110.292083,
+    "alamat": "Terminal Mangkang, Tugu, Semarang Barat",
+    "koridorId": [
+      1
+    ],
+    "koridorNama": [
+      "BRT Koridor 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "Toilet",
+      "Mushola"
+    ]
+  },
+  {
+    "id": 2,
+    "nama": "Halte Tambak Aji",
+    "lat": -6.977031,
+    "lng": 110.331057,
+    "alamat": "Jl. Siliwangi, Tambak Aji",
+    "koridorId": [
+      1
+    ],
+    "koridorNama": [
+      "BRT Koridor 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 3,
+    "nama": "Halte Karangayu",
+    "lat": -6.975736,
+    "lng": 110.381731,
+    "alamat": "Jl. Siliwangi, Karangayu",
+    "koridorId": [
+      1
+    ],
+    "koridorNama": [
+      "BRT Koridor 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 4,
+    "nama": "Halte Tugu Muda",
+    "lat": -6.98405,
+    "lng": 110.408307,
+    "alamat": "Jl. Imam Bonjol, Tugu Muda",
+    "koridorId": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "koridorNama": [
+      "BRT Koridor 1",
+      "BRT Koridor 2",
+      "BRT Koridor 4",
+      "BRT Koridor 5"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "CCTV"
+    ]
+  },
+  {
+    "id": 5,
+    "nama": "Halte Pandanaran",
+    "lat": -6.985006,
+    "lng": 110.414849,
+    "alamat": "Jl. Pandanaran",
+    "koridorId": [
+      1,
+      2
+    ],
+    "koridorNama": [
+      "BRT Koridor 1",
+      "BRT Koridor 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 6,
+    "nama": "Halte Simpang Lima",
+    "lat": -6.984069,
+    "lng": 110.418839,
+    "alamat": "Simpang Lima, Semarang",
+    "koridorId": [
+      1,
+      2,
+      5,
+      6,
+      7
+    ],
+    "koridorNama": [
+      "BRT Koridor 1",
+      "BRT Koridor 2",
+      "BRT Koridor 5",
+      "BRT Koridor 6",
+      "Feeder 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "CCTV",
+      "Toilet"
+    ]
+  },
+  {
+    "id": 7,
+    "nama": "Halte Dr. Cipto",
+    "lat": -6.982329,
+    "lng": 110.421632,
+    "alamat": "Jl. Dr. Cipto",
+    "koridorId": [
+      1
+    ],
+    "koridorNama": [
+      "BRT Koridor 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 8,
+    "nama": "Halte Majapahit",
+    "lat": -6.978814,
+    "lng": 110.450935,
+    "alamat": "Jl. Majapahit",
+    "koridorId": [
+      1
+    ],
+    "koridorNama": [
+      "BRT Koridor 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 9,
+    "nama": "Terminal Penggaron",
+    "lat": -6.973347,
+    "lng": 110.491976,
+    "alamat": "Terminal Penggaron, Pedurungan",
+    "koridorId": [
+      1
+    ],
+    "koridorNama": [
+      "BRT Koridor 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "Toilet",
+      "Mushola"
+    ]
+  },
+  {
+    "id": 10,
+    "nama": "Terminal Terboyo",
+    "lat": -6.948954,
+    "lng": 110.458577,
+    "alamat": "Terminal Terboyo, Genuk",
+    "koridorId": [
+      2
+    ],
+    "koridorNama": [
+      "BRT Koridor 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "Toilet",
+      "Mushola"
+    ]
+  },
+  {
+    "id": 11,
+    "nama": "Halte Kaligawe",
+    "lat": -6.959488,
+    "lng": 110.443822,
+    "alamat": "Jl. Kaligawe, Genuk",
+    "koridorId": [
+      2
+    ],
+    "koridorNama": [
+      "BRT Koridor 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 12,
+    "nama": "Halte Johar",
+    "lat": -6.976506,
+    "lng": 110.420546,
+    "alamat": "Pasar Johar, Semarang Tengah",
+    "koridorId": [
+      2
+    ],
+    "koridorNama": [
+      "BRT Koridor 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 13,
+    "nama": "Halte Bergota",
+    "lat": -7.004944,
+    "lng": 110.400361,
+    "alamat": "Jl. Sultan Agung, Bergota",
+    "koridorId": [
+      2
+    ],
+    "koridorNama": [
+      "BRT Koridor 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 14,
+    "nama": "Halte Banyumanik",
+    "lat": -7.030923,
+    "lng": 110.417657,
+    "alamat": "Jl. Setiabudi, Banyumanik",
+    "koridorId": [
+      2,
+      6
+    ],
+    "koridorNama": [
+      "BRT Koridor 2",
+      "BRT Koridor 6"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 15,
+    "nama": "Halte Sisemut",
+    "lat": -7.048846,
+    "lng": 110.362072,
+    "alamat": "Sisemut, Ungaran",
+    "koridorId": [
+      2
+    ],
+    "koridorNama": [
+      "BRT Koridor 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "Toilet"
+    ]
+  },
+  {
+    "id": 16,
+    "nama": "Halte Pelabuhan Tanjung Emas",
+    "lat": -6.94645,
+    "lng": 110.412281,
+    "alamat": "Pelabuhan Tanjung Emas",
+    "koridorId": [
+      3
+    ],
+    "koridorNama": [
+      "BRT Koridor 3"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 17,
+    "nama": "Halte Kota Lama",
+    "lat": -6.969041,
+    "lng": 110.424811,
+    "alamat": "Kawasan Kota Lama",
+    "koridorId": [
+      3
+    ],
+    "koridorNama": [
+      "BRT Koridor 3"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "CCTV"
+    ]
+  },
+  {
+    "id": 18,
+    "nama": "Halte Pemuda",
+    "lat": -6.981827,
+    "lng": 110.417504,
+    "alamat": "Jl. Pemuda",
+    "koridorId": [
+      3,
+      5
+    ],
+    "koridorNama": [
+      "BRT Koridor 3",
+      "BRT Koridor 5"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 19,
+    "nama": "Halte Balai Kota",
+    "lat": -6.982064,
+    "lng": 110.417512,
+    "alamat": "Depan Balai Kota Semarang",
+    "koridorId": [
+      3
+    ],
+    "koridorNama": [
+      "BRT Koridor 3"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "CCTV"
+    ]
+  },
+  {
+    "id": 20,
+    "nama": "RS Elizabeth",
+    "lat": -6.984505,
+    "lng": 110.41761,
+    "alamat": "Jl. Kawi, RS Elizabeth",
+    "koridorId": [
+      3
+    ],
+    "koridorNama": [
+      "BRT Koridor 3"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 21,
+    "nama": "Halte Cangkiran",
+    "lat": -7.070013,
+    "lng": 110.31399,
+    "alamat": "Cangkiran, Mijen",
+    "koridorId": [
+      4
+    ],
+    "koridorNama": [
+      "BRT Koridor 4"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 22,
+    "nama": "Halte Jrakah",
+    "lat": -7.028362,
+    "lng": 110.345442,
+    "alamat": "Jl. Jrakah",
+    "koridorId": [
+      4
+    ],
+    "koridorNama": [
+      "BRT Koridor 4"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 23,
+    "nama": "Halte Ngaliyan",
+    "lat": -7.016988,
+    "lng": 110.357139,
+    "alamat": "Jl. Prof. Hamka, Ngaliyan",
+    "koridorId": [
+      4
+    ],
+    "koridorNama": [
+      "BRT Koridor 4"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 24,
+    "nama": "Bandara Ahmad Yani",
+    "lat": -6.994792,
+    "lng": 110.399304,
+    "alamat": "Bandara Internasional Ahmad Yani",
+    "koridorId": [
+      4
+    ],
+    "koridorNama": [
+      "BRT Koridor 4"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "CCTV"
+    ]
+  },
+  {
+    "id": 25,
+    "nama": "Halte Marina",
+    "lat": -6.963277,
+    "lng": 110.360714,
+    "alamat": "Pantai Marina",
+    "koridorId": [
+      5
+    ],
+    "koridorNama": [
+      "BRT Koridor 5"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 26,
+    "nama": "Halte Puri Anjasmoro",
+    "lat": -6.967067,
+    "lng": 110.383668,
+    "alamat": "Puri Anjasmoro",
+    "koridorId": [
+      5
+    ],
+    "koridorNama": [
+      "BRT Koridor 5"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 27,
+    "nama": "Halte Tembalang",
+    "lat": -6.989676,
+    "lng": 110.422422,
+    "alamat": "Tembalang",
+    "koridorId": [
+      5
+    ],
+    "koridorNama": [
+      "BRT Koridor 5"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 28,
+    "nama": "UNDIP Tembalang",
+    "lat": -6.989676,
+    "lng": 110.422422,
+    "alamat": "Kampus UNDIP Tembalang",
+    "koridorId": [
+      5
+    ],
+    "koridorNama": [
+      "BRT Koridor 5"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 29,
+    "nama": "UNNES Sekaran",
+    "lat": -7.056502,
+    "lng": 110.387214,
+    "alamat": "Kampus UNNES Sekaran",
+    "koridorId": [
+      6
+    ],
+    "koridorNama": [
+      "BRT Koridor 6"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 30,
+    "nama": "Halte Jatingaleh",
+    "lat": -7.018305,
+    "lng": 110.408576,
+    "alamat": "Jl. Setiabudi, Jatingaleh",
+    "koridorId": [
+      6
+    ],
+    "koridorNama": [
+      "BRT Koridor 6"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 31,
+    "nama": "Halte Kagok",
+    "lat": -7.000038,
+    "lng": 110.420357,
+    "alamat": "Kagok, Candisari",
+    "koridorId": [
+      6
+    ],
+    "koridorNama": [
+      "BRT Koridor 6"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 32,
+    "nama": "Stasiun Tawang",
+    "lat": -6.965198,
+    "lng": 110.429257,
+    "alamat": "Stasiun Semarang Tawang",
+    "koridorId": [
+      7
+    ],
+    "koridorNama": [
+      "Feeder 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu",
+      "Toilet",
+      "CCTV"
+    ]
+  },
+  {
+    "id": 33,
+    "nama": "Halte Poncol",
+    "lat": -6.969928,
+    "lng": 110.422346,
+    "alamat": "Stasiun Poncol",
+    "koridorId": [
+      7
+    ],
+    "koridorNama": [
+      "Feeder 1"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 34,
+    "nama": "Halte Mijen",
+    "lat": -7.064963,
+    "lng": 110.311463,
+    "alamat": "Jl. Raya Mijen",
+    "koridorId": [
+      8
+    ],
+    "koridorNama": [
+      "Feeder 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  },
+  {
+    "id": 35,
+    "nama": "Halte Kedungpane",
+    "lat": -7.062527,
+    "lng": 110.310456,
+    "alamat": "Kedungpane, Mijen",
+    "koridorId": [
+      8
+    ],
+    "koridorNama": [
+      "Feeder 2"
+    ],
+    "fasilitas": [
+      "Shelter",
+      "Kursi Tunggu"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "tanggal": "2024-11-28",
+    "judul": "Penyesuaian Jadwal Koridor 1",
+    "kategori": "jadwal",
+    "konten": "Mulai 1 Desember 2024, jadwal operasional Koridor 1 (Mangkang - Penggaron) diperpanjang hingga pukul 22.00 WIB untuk melayani penumpang malam.",
+    "penting": true
+  },
+  {
+    "id": 2,
+    "tanggal": "2024-11-25",
+    "kategori": "info",
+    "judul": "Promo Kartu Trans Semarang",
+    "konten": "Dapatkan diskon 20% untuk pembelian kartu Trans Semarang baru di seluruh halte utama. Promo berlaku hingga 31 Desember 2024.",
+    "penting": false
+  },
+  {
+    "id": 3,
+    "tanggal": "2024-11-20",
+    "kategori": "pengalihan",
+    "judul": "Pengalihan Rute Koridor 3",
+    "konten": "Sehubungan dengan perbaikan jalan di kawasan Kota Lama, rute Koridor 3 dialihkan sementara melalui Jl. Pemuda. Pengalihan berlaku mulai 20-30 November 2024.",
+    "penting": true
+  },
+  {
+    "id": 4,
+    "tanggal": "2024-11-15",
+    "kategori": "event",
+    "judul": "Trans Semarang di Car Free Day",
+    "konten": "Trans Semarang berpartisipasi dalam Car Free Day setiap hari Minggu. Nikmati tarif promo Rp 1.000 untuk semua koridor selama acara berlangsung.",
+    "penting": false
+  },
+  {
+    "id": 5,
+    "tanggal": "2024-11-10",
+    "kategori": "info",
+    "judul": "Penambahan Armada Baru",
+    "konten": "Pemkot Semarang menambah 10 unit bus baru untuk meningkatkan pelayanan Trans Semarang. Bus baru dilengkapi dengan AC dan kursi prioritas yang lebih nyaman.",
+    "penting": false
+  },
+  {
+    "id": 6,
+    "tanggal": "2024-11-05",
+    "kategori": "maintenance",
+    "judul": "Perawatan Berkala Halte",
+    "konten": "Dilakukan perawatan berkala pada shelter halte Simpang Lima dan Tugu Muda. Penumpang diharapkan menunggu di area yang telah disediakan.",
+    "penting": false
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "kategori": "Cara Menggunakan",
+    "pertanyaan": "Bagaimana cara naik Trans Semarang?",
+    "jawaban": "1. Datang ke halte Trans Semarang terdekat\n2. Tunggu bus sesuai koridor tujuan\n3. Naik dari pintu depan dan tap kartu/bayar tunai\n4. Duduk atau berdiri dengan tertib\n5. Tekan tombol stop sebelum halte tujuan\n6. Turun dari pintu belakang"
+  },
+  {
+    "id": 2,
+    "kategori": "Cara Menggunakan",
+    "pertanyaan": "Apa saja metode pembayaran yang tersedia?",
+    "jawaban": "Trans Semarang menerima pembayaran:\n• Kartu Trans Semarang (tap)\n• E-money bank (BRI, BNI, Mandiri, BCA)\n• Uang tunai (siapkan uang pas)\n• QRIS (scan di mesin)"
+  },
+  {
+    "id": 3,
+    "kategori": "Tarif",
+    "pertanyaan": "Berapa tarif Trans Semarang?",
+    "jawaban": "Tarif Trans Semarang:\n• Umum: Rp 3.500\n• Pelajar (dengan kartu): Rp 1.500\n• Gratis untuk lansia 60+ dan penyandang disabilitas (dengan kartu khusus)\n• Transit antar koridor: GRATIS (dalam 1 jam)"
+  },
+  {
+    "id": 4,
+    "kategori": "Tarif",
+    "pertanyaan": "Apakah transit antar koridor berbayar?",
+    "jawaban": "Transit antar koridor GRATIS selama dalam waktu 1 jam dari tap pertama. Pastikan menggunakan kartu elektronik (bukan tunai) untuk mendapat fasilitas transit gratis."
+  },
+  {
+    "id": 5,
+    "kategori": "Jadwal",
+    "pertanyaan": "Jam berapa Trans Semarang beroperasi?",
+    "jawaban": "Jam operasional Trans Semarang:\n• Koridor 1-6: 05.30 - 21.00 WIB\n• Koridor 7-8 (Feeder): 06.00 - 20.00 WIB\n• Interval kedatangan: 10-15 menit (jam sibuk), 15-20 menit (jam normal)"
+  },
+  {
+    "id": 6,
+    "kategori": "Jadwal",
+    "pertanyaan": "Apakah Trans Semarang beroperasi di hari libur?",
+    "jawaban": "Ya, Trans Semarang beroperasi setiap hari termasuk hari libur nasional. Namun, jadwal bisa berubah pada hari-hari tertentu seperti Lebaran atau Tahun Baru. Cek pengumuman untuk informasi terbaru."
+  },
+  {
+    "id": 7,
+    "kategori": "Fasilitas",
+    "pertanyaan": "Apa saja fasilitas di dalam bus?",
+    "jawaban": "Fasilitas di bus Trans Semarang:\n• AC (pendingin udara)\n• Kursi prioritas untuk lansia, ibu hamil, dan disabilitas\n• Pegangan tangan untuk penumpang berdiri\n• Informasi rute digital\n• CCTV keamanan"
+  },
+  {
+    "id": 8,
+    "kategori": "Fasilitas",
+    "pertanyaan": "Apakah boleh membawa sepeda ke dalam bus?",
+    "jawaban": "Sepeda lipat diperbolehkan dengan syarat tidak mengganggu penumpang lain. Sepeda non-lipat tidak diperbolehkan masuk ke dalam bus."
+  },
+  {
+    "id": 9,
+    "kategori": "Aturan",
+    "pertanyaan": "Apa saja yang dilarang di dalam bus?",
+    "jawaban": "Larangan di bus Trans Semarang:\n• Merokok\n• Makan dan minum (kecuali air putih)\n• Membawa hewan (kecuali hewan penuntun)\n• Membuang sampah sembarangan\n• Berbicara dengan pengemudi saat bus berjalan\n• Mengeluarkan tangan/kepala dari jendela"
+  },
+  {
+    "id": 10,
+    "kategori": "Aturan",
+    "pertanyaan": "Bagaimana jika ada barang tertinggal?",
+    "jawaban": "Jika ada barang tertinggal:\n1. Hubungi hotline Trans Semarang: (024) 3547xxx\n2. Laporkan ciri-ciri barang dan nomor bus/koridor\n3. Barang akan disimpan di kantor pusat selama 30 hari\n4. Ambil dengan menunjukkan identitas diri"
+  },
+  {
+    "id": 11,
+    "kategori": "Kartu",
+    "pertanyaan": "Bagaimana cara mendapatkan kartu Trans Semarang?",
+    "jawaban": "Kartu Trans Semarang bisa didapat di:\n• Halte utama (Simpang Lima, Tugu Muda, Terminal Mangkang, Terminal Penggaron)\n• Kantor Dinas Perhubungan Kota Semarang\n• Event/pameran tertentu\n\nBiaya kartu: Rp 25.000 (termasuk saldo Rp 10.000)"
+  },
+  {
+    "id": 12,
+    "kategori": "Kartu",
+    "pertanyaan": "Bagaimana cara isi ulang (top up) saldo kartu?",
+    "jawaban": "Top up saldo kartu bisa dilakukan di:\n• Halte-halte utama\n• Minimarket (Indomaret, Alfamart)\n• Mobile banking\n• ATM (bank tertentu)\n\nMinimal top up: Rp 20.000"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "kategori": "Umum",
+    "tarifTunai": 4000,
+    "tarifNonTunai": 3500,
+    "keterangan": "Tarif normal untuk penumpang dewasa",
+    "icon": "🧑",
+    "bgColor": "bg-blue-600",
+    "syarat": null
+  },
+  {
+    "id": 2,
+    "kategori": "Pelajar / Mahasiswa",
+    "tarifTunai": 2000,
+    "tarifNonTunai": 2000,
+    "keterangan": "Tarif khusus untuk pelajar dan mahasiswa",
+    "icon": "🎒",
+    "bgColor": "bg-green-600",
+    "syarat": "Wajib menunjukkan Kartu Pelajar/KTM & berseragam (untuk sekolah)"
+  },
+  {
+    "id": 3,
+    "kategori": "Disabilitas",
+    "tarifTunai": 2000,
+    "tarifNonTunai": 2000,
+    "keterangan": "Tarif khusus untuk penyandang disabilitas",
+    "icon": "♿",
+    "bgColor": "bg-teal-600",
+    "syarat": null
+  },
+  {
+    "id": 4,
+    "kategori": "Anak-anak",
+    "tarifTunai": 4000,
+    "tarifNonTunai": 3500,
+    "keterangan": "Anak-anak dengan tinggi >80cm atau usia >5 tahun",
+    "icon": "👶",
+    "bgColor": "bg-pink-600",
+    "syarat": "Biasanya tinggi badan >80cm atau usia >5 tahun sudah bayar penuh (Ketentuan bisa berubah di lapangan)"
+  },
+  {
+    "id": 5,
+    "kategori": "Lansia (>60 thn)",
+    "tarifTunai": 4000,
+    "tarifNonTunai": 3500,
+    "keterangan": "Tarif untuk lansia usia 60 tahun ke atas",
+    "icon": "👴",
+    "bgColor": "bg-orange-600",
+    "syarat": "Masuk kategori umum (kecuali ada kartu khusus veteran/member tertentu)"
+  }
+]
